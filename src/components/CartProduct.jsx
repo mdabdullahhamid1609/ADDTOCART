@@ -20,14 +20,12 @@ const CartProduct = ({ product }) => {
   return (
     <div className="flex items-center gap-4 bg-white p-4 rounded-lg shadow-md mb-4">
       
-      {/* Image */}
       <img
         src={product.thumbnail}
         alt={product.title}
         className="w-24 h-24 object-cover rounded-md"
       />
 
-      {/* Details */}
       <div className="flex-1">
         <h4 className="text-lg font-semibold text-gray-800">
           {product.title}
@@ -37,7 +35,6 @@ const CartProduct = ({ product }) => {
           ${product.price}
         </p>
 
-        {/* Quantity Controls */}
         <div className="flex items-center gap-3 mt-3">
           <button className="w-8 h-8 flex items-center justify-center border rounded hover:bg-gray-100"
           onClick={() => decrease(product.id)}>
@@ -55,7 +52,6 @@ const CartProduct = ({ product }) => {
         </div>
       </div>
 
-      {/* Remove Button */}
       <button className="text-red-500 hover:text-red-700 font-semibold"
       
               onClick={() => dispatch({ type: "REMOVE", id: product.id })}>
